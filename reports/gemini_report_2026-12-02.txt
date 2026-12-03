@@ -1,0 +1,22 @@
+
+============================================================
+📅 YIELD CURVE DAILY REPORT - 2026-12-02
+============================================================
+
+📊 YIELD DATA:
+  3M: 4.33%   2Y: 4.86%   5Y: 4.91%
+  10Y: 5.07%   30Y: 5.42%
+
+📈 SPREADS:
+  30Y-2Y (Liquidity): 0.56%
+  10Y-2Y (Risk):      0.21%
+  10Y-3M (Recession): 0.74%
+  30Y-5Y (Long-Term): 0.51%
+
+🔍 REGIME: NORMAL_UPWARD_SLOPING (Confidence: 0.60)
+  Positive but flat curve. Moderate expansion, watch for directional change.
+
+📋 AI ANALYSIS:
+⚠️ No API key. Please set GEMINI_API_KEY.
+============================================================
+✅ 2026-12-03 22:06:14 | Gemini
